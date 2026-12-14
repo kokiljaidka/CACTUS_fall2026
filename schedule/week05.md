@@ -116,7 +116,7 @@ Post a time check in the main chat at each boundary. Hints for Exercise 3 come f
 
 ### Warm-up for Exercise 4: read before you name (15 min)
 
-Before you cluster the Reddit posts, practice on a small toy set of 60 short texts. The notebook clusters them and prints each cluster's top words. Your job is to decide whether each cluster can be named.
+Before you cluster the Reddit posts, practice on a small toy set of 60 short texts. The **Slide 9 lecture notebook** (under Your links, Session 1) clusters them and prints each cluster's top words. Your job is to decide whether each cluster can be named.
 
 1. **Guess** what each cluster is about from the top words only. Write it down.
 2. **Read** 5 examples from each cluster. Was your guess right?
@@ -131,8 +131,10 @@ Before you cluster the Reddit posts, practice on a small toy set of 60 short tex
 
 Then try `k` = 3 and 5 and see what happens to the mixed texts. Reading ten examples takes about five minutes, so do not skip it.
 
+<!-- facilitator:start -->
 !!! tip "Facilitator note"
     Expect roughly three clean topic clusters, one boilerplate cluster, and one or two leftover clusters. KMeans can put a few mixed texts into a topic cluster, which is a good moment to show that a coherent-looking cluster can still contain strays. Students who name the mixed cluster "everyday life" from the top words alone have fallen into the trap, so let them, then have them read the examples.
+<!-- facilitator:end -->
 
 ### Extra: tokenizing and cleaning other languages (for Exercise 1)
 
@@ -158,7 +160,8 @@ Jieba is for Chinese only. These three languages use spaces between words, so no
     امریکی حکومت نے سال 2026 میں مصنوعی ذہانت (AI) کے نئے قواعد کا اعلان کیا۔ حکام نے کہا کہ AI کمپنیوں کو اپنے ماڈل یورپی یونین اور برطانیہ کو بتانے ہوں گے۔ ایک AI لیبارٹری نے کہا، "ہمیں وقت دیں۔" یہ قواعد صحت اور مالیات میں استعمال ہونے والی AI پر بھی لاگو ہوتے ہیں۔ ناقدین کا کہنا ہے کہ منصوبہ بہت سست ہے، جبکہ دوسروں کے خیال میں یہ بہت سخت ہے۔
     </div>
 
-For each language, compare the raw top 10 words with the cleaned top 10, then ask what the cleaning deleted that you wanted.
+The code is in the **Slide 5 lecture notebook** (under Your links, Session 1). For each language, compare the raw top 10 words with the cleaned top 10, then ask what the cleaning deleted that you wanted.
+
 ## Homework (45 minutes or less)
 
 - Run one method from today on your own project's text, or on a sample of it.

@@ -72,7 +72,12 @@ WEEKS = {
         "downloads": [],
     },
     "weeks/week05.md": {
-        "notebook": "week05_analyze_text.ipynb",
+        "notebooks": [
+            ("Open the notebook in Colab", "week05_analyze_text.ipynb", "s2"),
+            ("Lecture notebook, slide 4: tokenizing Chinese with jieba", "week05_lecture_slide4_chinese_jieba.ipynb", "s1"),
+            ("Lecture notebook, slide 5: cleaning and counting in English, Indonesian, Arabic and Urdu", "week05_lecture_slide5_other_languages.ipynb", "s1"),
+            ("Lecture notebook, slide 9: read before you name", "week05_lecture_slide9_read_before_you_name.ipynb", "s1"),
+        ],
         "slides": ("Lecture slides", "week05_analyze_text"),
         "practice": ("What Counts as a Word? (practice page)", "week05_what_counts_as_a_word.html"),
         "downloads": [],

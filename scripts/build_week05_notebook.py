@@ -47,6 +47,11 @@ Turning text into numbers loses things. Today you split text into tokens, count 
 - Keys and passwords never go in a cell.
 
 **Run cells one at a time**, not "Run all". Some cells are for you to fill in.
+
+**Lecture notebooks** (the live demos from the learning session)
+- [Slide 4: tokenizing Chinese with jieba](https://colab.research.google.com/github/kokiljaidka/CACTUS_fall2026/blob/main/notebooks/week05_lecture_slide4_chinese_jieba.ipynb)
+- [Slide 5: cleaning and counting in English, Indonesian, Arabic and Urdu](https://colab.research.google.com/github/kokiljaidka/CACTUS_fall2026/blob/main/notebooks/week05_lecture_slide5_other_languages.ipynb)
+- [Slide 9: read before you name](https://colab.research.google.com/github/kokiljaidka/CACTUS_fall2026/blob/main/notebooks/week05_lecture_slide9_read_before_you_name.ipynb)
 """)
 
 md("""
