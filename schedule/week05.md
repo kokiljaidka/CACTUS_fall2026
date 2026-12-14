@@ -113,6 +113,52 @@ Notebook: `notebooks/week05_analyze_text.ipynb`. Pairs in breakout rooms. Exerci
 
 Post a time check in the main chat at each boundary. Hints for Exercise 3 come from facilitators only.
 
+
+### Warm-up for Exercise 4: read before you name (15 min)
+
+Before you cluster the Reddit posts, practice on a small toy set of 60 short texts. The notebook clusters them and prints each cluster's top words. Your job is to decide whether each cluster can be named.
+
+1. **Guess** what each cluster is about from the top words only. Write it down.
+2. **Read** 5 examples from each cluster. Was your guess right?
+3. **Give a verdict** for each cluster (see the table below).
+4. **Remove** any boilerplate cluster, re-cluster, and say that you removed it.
+
+| Verdict | What you see in the examples | What to do |
+|---|---|---|
+| Coherent | Five examples, one topic | Name it |
+| Too mixed | General words, unrelated examples | Do not name it |
+| Boilerplate | "Subscribe", "sign in", "newsletter" | Remove it and say you did |
+
+Then try `k` = 3 and 5 and see what happens to the mixed texts. Reading ten examples takes about five minutes, so do not skip it.
+
+!!! tip "Facilitator note"
+    Expect roughly three clean topic clusters, one boilerplate cluster, and one or two leftover clusters. KMeans can put a few mixed texts into a topic cluster, which is a good moment to show that a coherent-looking cluster can still contain strays. Students who name the mixed cluster "everyday life" from the top words alone have fallen into the trap, so let them, then have them read the examples.
+
+### Extra: tokenizing and cleaning other languages (for Exercise 1)
+
+Jieba is for Chinese only. These three languages use spaces between words, so no segmenter is needed, but cleaning still hides things.
+
+| Language | Segmenter? | Stopword list | Watch for |
+|---|---|---|---|
+| Chinese | Yes (jieba) | Custom or from a file | Wrong splits, such as 寫功課 cut into 寫功 + 課 |
+| Indonesian | No | NLTK | "kami" (us/we) is a stopword; short acronyms AI and AS (the US) are deleted by a length filter |
+| Arabic | No | NLTK | Letter variants and diacritics need normalizing; prefixes like ال (the) and و (and) are attached to words; many common words are only two letters |
+| Urdu | No | spaCy | Arabic and Urdu forms of the same letter split one word into two; Latin acronyms like AI vanish if the pattern only matches Urdu letters; spacing is inconsistent |
+
+??? note "Indonesian sample text"
+    Pemerintah AS mengumumkan aturan baru tentang AI pada tahun 2026. Para pejabat mengatakan bahwa perusahaan AI harus melaporkan model mereka kepada Uni Eropa dan Inggris. Salah satu laboratorium AI berkata, "Beri kami waktu." Aturan ini mencakup AI yang digunakan di bidang kesehatan dan keuangan. Para kritikus mengatakan rencana AS terlalu lambat, sementara yang lain mengatakan terlalu ketat. Baca selengkapnya di https://example.com/aturan-ai.
+
+??? note "Arabic sample text"
+    <div dir="rtl" lang="ar">
+    أعلنت حكومة الولايات المتحدة عن قواعد جديدة للذكاء الاصطناعي في عام 2026. وقال المسؤولون إن على شركات الذكاء الاصطناعي أن تبلغ الاتحاد الأوروبي وبريطانيا عن نماذجها. وقال أحد المختبرات: «أعطونا وقتا». تشمل القواعد الذكاء الاصطناعي المستخدم في الصحة والمالية. ويرى المنتقدون أن الخطة بطيئة جدا، بينما يراها آخرون صارمة جدا.
+    </div>
+
+??? note "Urdu sample text"
+    <div dir="rtl" lang="ur">
+    امریکی حکومت نے سال 2026 میں مصنوعی ذہانت (AI) کے نئے قواعد کا اعلان کیا۔ حکام نے کہا کہ AI کمپنیوں کو اپنے ماڈل یورپی یونین اور برطانیہ کو بتانے ہوں گے۔ ایک AI لیبارٹری نے کہا، "ہمیں وقت دیں۔" یہ قواعد صحت اور مالیات میں استعمال ہونے والی AI پر بھی لاگو ہوتے ہیں۔ ناقدین کا کہنا ہے کہ منصوبہ بہت سست ہے، جبکہ دوسروں کے خیال میں یہ بہت سخت ہے۔
+    </div>
+
+For each language, compare the raw top 10 words with the cleaned top 10, then ask what the cleaning deleted that you wanted.
 ## Homework (45 minutes or less)
 
 - Run one method from today on your own project's text, or on a sample of it.
