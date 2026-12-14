@@ -39,6 +39,7 @@ PAGES = {
     "schedule/week08.md": "weeks/week08.md",
     "project/rerun_report.md": "rerun-report.md",
     "project/participants.md": "participants.md",
+    "project/glossary.md": "glossary.md",
     "project/ethics_checklist.md": "ethics.md",
     "facilitators/README.md": "facilitators/index.md",
     "facilitators/week_by_week.md": "facilitators/weeks.md",

@@ -17,6 +17,8 @@ By the end of the week, students can:
 5. Report where each method fails, in a sentence.
 6. Compare a method's output with what they read in the texts, as a verification step.
 
+**New words this week** (token, stopwords, TF-IDF, compound score, cluster and more) are explained in the [Glossary](../project/glossary.md#week-5-analyze-text).
+
 ## Data
 
 | Session | Dataset | Why |
