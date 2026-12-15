@@ -23,6 +23,11 @@ markdown_extensions:
   - attr_list
   - admonition
   - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Home: index.md
   - Weeks:
@@ -38,6 +43,7 @@ nav:
   - Project guide: project.md
   - Getting data access: access.md
   - Ethics checklist: ethics.md
+  - "Text analysis: what to do first": text-pipeline.md
   - Glossary: glossary.md
   - Rerun report template: rerun-report.md
   - Participants: participants.md

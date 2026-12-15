@@ -166,6 +166,7 @@ The code is in the **Slide 5 lecture notebook** (under Your links, Session 1). F
 
 ## Homework (45 minutes or less)
 
+- **Not sure which step comes first on your own text?** Use the flowchart in [Text analysis: what to do first](../project/text_pipeline.md).
 - Run one method from today on your own project's text, or on a sample of it.
 - Add to your project card: one thing this method would hide in your data.
 
