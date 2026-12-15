@@ -36,6 +36,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 - **Before the learning session:** [Chapter 7](https://cssbook.net/content/chapter07.html), section 7.1 (simple exploratory data analysis).
 - **Before the coding session:** [Chapter 8](https://cssbook.net/content/chapter08.html), sections 8.1 to 8.2 (statistical modeling and prediction; concepts and principles), and [Chapter 4](https://cssbook.net/content/chapter04.html), section 4.3 (GitHub and notebooks).
 
+**Optional Python reference:** *Think Python*, [Ch 7](https://allendowney.github.io/ThinkPython/chap07.html), sections 7.3 and 7.4; [Ch 12](https://allendowney.github.io/ThinkPython/chap12.html), section 12.6. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 ## Before the session
 
 - Create a GitHub account (free) at https://github.com. Do this before the coding session so it is not done in the session.

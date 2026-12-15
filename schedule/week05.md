@@ -36,6 +36,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 - **Before the learning session:** [Chapter 9](https://cssbook.net/content/chapter09.html), section 9.1 (text as a string of characters).
 - **Before the coding session:** [Chapter 10](https://cssbook.net/content/chapter10.html), sections 10.1 and 10.4 (bag of words; which preprocessing to use), and [Chapter 11](https://cssbook.net/content/chapter11.html), section 11.3 (dictionary approaches).
 
+**Optional Python reference:** *Think Python*, [Ch 8](https://allendowney.github.io/ThinkPython/chap08.html), sections 8.5 and 8.7 to 8.9; [Ch 12](https://allendowney.github.io/ThinkPython/chap12.html), sections 12.1 to 12.3 and 12.7; [Ch 18](https://allendowney.github.io/ThinkPython/chap18.html), section 18.2. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 <!-- facilitator:start -->
 ## Materials
 

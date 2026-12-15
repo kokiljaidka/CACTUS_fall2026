@@ -40,6 +40,7 @@ PAGES = {
     "project/rerun_report.md": "rerun-report.md",
     "project/participants.md": "participants.md",
     "project/glossary.md": "glossary.md",
+    "project/python_reference.md": "python-reference.md",
     "project/text_pipeline.md": "text-pipeline.md",
     "project/ethics_checklist.md": "ethics.md",
     "facilitators/README.md": "facilitators/index.md",

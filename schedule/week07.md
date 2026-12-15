@@ -27,6 +27,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 
 - **Before Session 1:** [Chapter 8](https://cssbook.net/content/chapter08.html), sections 8.1 and 8.2 (which you saw in Week 3) and section 8.5 (validation and best practices). Read them again with this question: what if my rows come in groups?
 
+**Optional Python reference:** *Think Python*, [Ch 12](https://allendowney.github.io/ThinkPython/chap12.html), section 12.6; [Ch 18](https://allendowney.github.io/ThinkPython/chap18.html), sections 18.1 and 18.5. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 <!-- facilitator:start -->
 Check before this goes live whether the book covers grouped (multilevel) models, and add a supplementary reading if it does not.
 <!-- facilitator:end -->

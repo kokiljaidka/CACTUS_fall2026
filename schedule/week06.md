@@ -34,6 +34,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 - **Before the learning session:** [Chapter 11](https://cssbook.net/content/chapter11.html), section 11.1 (choosing a method) and section 11.4 (supervised classification).
 - **Before the coding session:** [Chapter 8](https://cssbook.net/content/chapter08.html), section 8.5 (validation and best practices).
 
+**Optional Python reference:** *Think Python*, [Ch 10](https://allendowney.github.io/ThinkPython/chap10.html), sections 10.4 and 10.5; [Ch 11](https://allendowney.github.io/ThinkPython/chap11.html), sections 11.4 and 11.6. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 <!-- facilitator:start -->
 ## Materials
 

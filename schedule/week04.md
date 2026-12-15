@@ -43,6 +43,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 - **Before the learning session:** [Chapter 12](https://cssbook.net/content/chapter12.html), section 12.4 (ethical, legal, and practical considerations).
 - **Before the coding session:** Chapter 12, section 12.1 (web APIs), and [Chapter 5](https://cssbook.net/content/chapter05.html), section 5.3 (data from online sources).
 
+**Optional Python reference:** *Think Python*, [Ch 13](https://allendowney.github.io/ThinkPython/chap13.html), sections 13.1, 13.2 and 13.5; [Ch 8](https://allendowney.github.io/ThinkPython/chap08.html), section 8.6. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 <!-- facilitator:start -->
 ## Materials
 

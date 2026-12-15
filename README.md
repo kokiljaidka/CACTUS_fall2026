@@ -70,6 +70,8 @@ Everything you need for a week is in its row: the date, what you will do, the re
 
 The course text is *Computational Analysis of Communication* by van Atteveldt, Trilling & Arcila (2022), free and open access at [cssbook.net](https://cssbook.net). The book shows code in Python and R: **follow the Python.** You will not type this code from memory (an AI assistant writes it with you). The book is where you learn what the code means, so you can check it. Reading is required but not graded.
 
+**Want a basic Python book as well?** The course book often assumes you know the Python it uses. *Think Python* by Allen Downey is free and written for beginners. The [Python reference](project/python_reference.md) page lists which chapter helps with which week. It is optional.
+
 | Week | Date | You will be able to… | Read first (required) | Have ready | Data |
 |---|---|---|---|---|---|
 | [1: Define your problem, and how code thinks](schedule/week01.md) | Tue Nov 17 (two sessions) | Write a project card: case study, main question, sub-questions. Explain variables, lists, dictionaries, functions, and loops. Run a notebook, read a search response, and ask an AI to explain code | [Ch 1](https://cssbook.net/content/chapter01.html) §1.1; [Ch 3](https://cssbook.net/content/chapter03.html) §3.1 to 3.3 (objects and data types, loops and conditions, functions) | A Google account, a chat AI, a rough topic. Tell us whether you already have data for your project. SerpAPI is optional | Google search, news, and trends results for AI topics across Singapore, Hong Kong, and Taiwan (saved searches) |

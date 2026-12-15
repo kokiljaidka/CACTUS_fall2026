@@ -22,6 +22,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 
 - **Before the exercise:** [Chapter 15](https://cssbook.net/content/chapter15.html), section 15.3 (publishing your source), and [Chapter 16](https://cssbook.net/content/chapter16.html), section 16.3 (open, transparent, and ethical computational science).
 
+**Optional Python reference:** *Think Python*, [Ch 4](https://allendowney.github.io/ThinkPython/chap04.html), sections 4.7 and 4.8. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 ## Before presentation day: the reproducibility exercise
 
 Do this in pairs, before Jan 19. The slides (about 20 minutes) and the practice page (about 20 minutes, optional) are in "Your links".

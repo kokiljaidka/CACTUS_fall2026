@@ -35,6 +35,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 - **Before Session 1:** [Chapter 1, Introduction](https://cssbook.net/content/chapter01.html), section 1.1 (the role of computational analysis).
 - **Before Session 2:** [Chapter 3, Programming concepts for data analysis](https://cssbook.net/content/chapter03.html), sections 3.1 to 3.3. Read for the ideas (objects, loops and conditions, functions). You will not type this code yourself: an AI will help, and you use the book to check it.
 
+**Optional Python reference:** *Think Python*, [Ch 2](https://allendowney.github.io/ThinkPython/chap02.html), sections 2.1, 2.4, 2.6 and 2.7; [Ch 3](https://allendowney.github.io/ThinkPython/chap03.html), sections 3.1 to 3.4 and 3.7; [Ch 9](https://allendowney.github.io/ThinkPython/chap09.html), sections 9.1 and 9.7; [Ch 10](https://allendowney.github.io/ThinkPython/chap10.html), sections 10.1, 10.2 and 10.6. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 <!-- facilitator:start -->
 Section titles were checked against the chapter pages on cssbook.net (Nov 2026), but the chapter contents have not been reviewed for this course. Skim them before the week. The book predates AI coding assistants and assumes you type the code yourself.
 <!-- facilitator:end -->

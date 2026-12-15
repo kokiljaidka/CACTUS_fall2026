@@ -45,6 +45,8 @@ From *Computational Analysis of Communication* ([cssbook.net](https://cssbook.ne
 - **Before the learning session (this covers data types and messy data, which the session only mentions):** [Chapter 5, From file to data frame and back](https://cssbook.net/content/chapter05.html), sections 5.1 to 5.2.
 - **Before the coding session:** [Chapter 6, Data wrangling](https://cssbook.net/content/chapter06.html), sections 6.1 to 6.4 (filtering, calculating, grouping, merging), and [Chapter 4, How to write code](https://cssbook.net/content/chapter04.html), section 4.2 (understanding errors and getting help).
 
+**Optional Python reference:** *Think Python*, [Ch 5](https://allendowney.github.io/ThinkPython/chap05.html), sections 5.2 to 5.4; [Ch 6](https://allendowney.github.io/ThinkPython/chap06.html), sections 6.1 and 6.2; [Ch 3](https://allendowney.github.io/ThinkPython/chap03.html), section 3.7. See the [Python reference](../project/python_reference.md) page for what each one explains.
+
 <!-- facilitator:start -->
 Section titles were checked against the chapter pages on cssbook.net (Nov 2026), but the chapter contents have not been reviewed for this course. Skim them before the week. The book predates AI coding assistants and assumes you type the code yourself.
 <!-- facilitator:end -->

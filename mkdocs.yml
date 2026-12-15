@@ -45,6 +45,7 @@ nav:
   - Ethics checklist: ethics.md
   - "Text analysis: what to do first": text-pipeline.md
   - Glossary: glossary.md
+  - "Python reference (Think Python)": python-reference.md
   - Rerun report template: rerun-report.md
   - Participants: participants.md
   - For facilitators:
