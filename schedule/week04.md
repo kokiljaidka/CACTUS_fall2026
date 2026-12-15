@@ -18,6 +18,8 @@ By the end of the week, students can:
 6. Record what was collected, when, how, and with which query, so someone else could repeat it.
 7. Compare what was collected with what was saved and what was parsed, to catch silent loss.
 
+**New words?** The words used in Weeks 1 to 4 are explained in the [Glossary](../project/glossary.md#weeks-1-to-4-the-foundations).
+
 ## Get your data before the session
 
 **If you do not have data yet, talk to the facilitators offline in Week 1.** Do not wait until Week 4. You should have your data by Week 3. The facilitators can help with Twitter/X, Instagram, Facebook, Reddit, and Bluesky data. See [Getting data access](../project/getting_data_access.md) for how to get data and a shared table of what works, and the [Ethics checklist](../project/ethics_checklist.md) for the questions to answer before you collect.

@@ -17,6 +17,8 @@ By the end of the week, students can:
 5. Spot common AI mistakes in statistics code: the wrong test for the data, a group stored as a number, rows silently dropped, over-claiming from a result.
 6. Put a notebook and their verification log on GitHub, without any key in it.
 
+**New words?** The words used in Weeks 1 to 4 are explained in the [Glossary](../project/glossary.md#weeks-1-to-4-the-foundations).
+
 ## Data
 
 | Session | Dataset | Why |

@@ -13,6 +13,8 @@ By the end of the week, students can:
 5. Find mistakes in AI-written code without being told where they are.
 6. Read an error message, explain it in their own words, then fix it.
 
+**New words?** The words used in Weeks 1 to 4 are explained in the [Glossary](../project/glossary.md#weeks-1-to-4-the-foundations).
+
 ## Data
 
 | Session | Dataset | Why |

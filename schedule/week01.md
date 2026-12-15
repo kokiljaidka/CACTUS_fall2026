@@ -14,6 +14,8 @@ By the end of the week, students can:
 6. Ask an AI assistant to explain code, and test one of its claims.
 7. Keep an API key secret (Colab Secrets, never in a chat, notebook, or repo).
 
+**New words?** The words used in Weeks 1 to 4 are explained in the [Glossary](../project/glossary.md#weeks-1-to-4-the-foundations).
+
 <!-- facilitator:start -->
 ## Materials
 
