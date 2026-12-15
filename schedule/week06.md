@@ -17,6 +17,8 @@ By the end of the week, students can:
 5. Read disagreements and sort them: the labeler is wrong, the codebook does not say, or the human label is questionable.
 6. Say, in a sentence, what a result supports, with the sample size and what was not tested.
 
+**New words this week** are explained in the [Glossary](../project/glossary.md#week-6-ai-as-annotator).
+
 ## Data
 
 | Session | Dataset | Why |

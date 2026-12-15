@@ -124,3 +124,84 @@ These four weeks share most of their words, so they are in one list, grouped by 
 - **Cluster:** one of those groups.
 - **Top words (of a cluster):** the most characteristic words of that group. They are a summary, not evidence, so read examples before naming it.
 - **Coherent / too mixed:** whether a cluster's examples share one topic (coherent), or are unrelated (too mixed, do not name it).
+
+## Week 6: AI as annotator
+
+### Labeling
+
+- **Label / annotate:** to label (or annotate) a text is to decide which category it belongs to, such as abusive or not abusive.
+- **Annotator / labeler:** whoever does the labeling: a person, or an AI.
+- **Codebook:** the written rules for a label: a definition, examples of yes and no, and a rule for hard cases.
+- **Edge case:** a text the definition does not clearly cover. A good codebook says what to do with it.
+- **Human labels:** labels given by people who followed the codebook. They are what you compare the AI against. People make mistakes too.
+- **Prompt template:** the fixed text you send to the AI for every message, with the codebook in it and a slot for the message.
+- **Fixed format:** asking the AI to answer in exactly one form, such as 0 or 1, so that code can read every answer.
+- **Record the run:** write down the model name, the prompt and the date. Models change, so without these nobody can repeat your labels.
+
+### Measuring agreement
+
+- **Confusion matrix:** a small table of four counts: both said yes, both said no, the AI said yes and the person said no, and the other way round.
+- **Accuracy:** the share of texts where the AI and the person agree.
+- **Baseline ("always no"):** the accuracy you would get by answering no to everything. If only 10% of texts are abusive, "always no" is 90% accurate and finds nothing.
+- **Rare label:** a label that applies to few texts. Accuracy misleads most when the label is rare.
+- **Precision:** of the texts the AI labeled yes, the share that the person also labeled yes. Low precision means many false alarms.
+- **Recall:** of the texts the person labeled yes, the share that the AI found. Low recall means many misses.
+- **Cohen's kappa:** agreement beyond what chance would give. 0 means no better than chance, and 1 means perfect agreement. Unlike accuracy, it is not flattered by a rare label.
+- **Disagreement:** a text where the AI and the person differ. Read them and sort them by reason: the AI is wrong, the codebook does not say, or the human label is questionable.
+
+### Reporting it honestly
+
+- **Tune:** change your definition or prompt to do better on some texts.
+- **Fresh set (held-out set):** texts you did not use for tuning. Score them once, at the end. A score on the texts you tuned on is optimistic.
+- **Sample size:** how many texts the result rests on. Say it with every number.
+- **De-identify:** remove names, handles and links before you send any text to an AI service, and check that your data terms and ethics approval allow it.
+- **Bootstrap range:** a range for a number such as kappa, made by resampling your texts many times. It shows how much the number could move.
+
+## Week 7: Applying statistics to social media data
+
+### The shared core (Session 1)
+
+- **Known-answer test:** run your method on data where you already know the answer, before you trust it on real data.
+- **Plant:** build an effect, a group or a pattern into simulated data on purpose, so you know what the method should find.
+- **Nested / grouped data:** rows that belong to groups, such as comments under posts, or posts by the same account.
+- **Independent:** rows that tell you something separate from each other. Twelve comments under three posts are closer to three independent chances than to twelve.
+- **Standard error:** how much an estimate would move from sample to sample. A smaller standard error is a claim of more certainty.
+- **Naive standard error:** one computed as if every row were independent. With grouped data it is too small, so results look more certain than they are.
+- **Clustered (cluster-robust) standard error:** one that accounts for the groups. Use it when rows come in groups.
+- **Mixed model:** a model that gives each group its own baseline. It is another way to account for grouping.
+- **Count:** an outcome that is a whole number of things, such as comments or shares.
+- **Exposure / offset:** the size of the opportunity behind a count, such as followers. With it you model comments per follower, so that bigger accounts do not look more engaging only because they are bigger.
+- **Poisson regression:** a regression made for counts.
+- **Rate ratio:** how many times higher (or lower) the rate is in one group than in another. 0.8 means 20% lower.
+- **Permutation test:** shuffle the labels many times to see what chance alone produces, then compare your real result with that. With grouped data, shuffle whole groups.
+- **Bootstrap:** resample your data many times to see how much a result moves.
+
+### Track A: networks
+
+- **Network / graph:** accounts and the connections between them.
+- **Node / edge:** a node is one account. An edge is one connection, such as a reply or a mention.
+- **Directed:** an edge with a direction: A replied to B is not the same as B replied to A.
+- **Degree (in and out):** how many connections a node has. In-degree counts replies received, and out-degree counts replies sent.
+- **Hub:** a node with many more connections than the rest.
+- **Community:** a set of nodes that connect to each other more than to the rest of the network.
+- **Modularity:** a score for how well a network splits into communities.
+- **Bot:** an automated account. A few bots can distort who looks central.
+- **Degree-preserving shuffle:** rewire the edges at random while each node keeps its number of connections. It shows what the network looks like by chance.
+- **Adjusted Rand index:** a score for how well two groupings match, such as the communities you found and the ones that were planted. 1 is a perfect match, and about 0 is chance.
+
+### Track B: images and memes
+
+- **Fingerprint (perceptual hash):** a short code computed from an image. Images that look alike get similar codes, even after a crop or a new caption.
+- **Near-duplicate:** an image that is almost the same as another one.
+- **Template:** the base image that many memes reuse.
+- **Threshold:** how similar two fingerprints must be to count as the same template. Too loose and everything merges, too strict and copies are missed.
+- **Repost:** the same image posted again, exactly or nearly.
+
+### Track C: a mock feed or experiment
+
+- **Condition:** one version of what people see in an experiment, such as a post with a label or without one.
+- **Randomize:** assign people to conditions by chance, so that the groups are alike apart from the condition.
+- **Manipulation check:** a question that tests whether people noticed the thing you changed.
+- **Interaction:** when the effect of one thing depends on another, such as a label that matters for anonymous accounts and not for news outlets.
+- **All randomized people:** analyze everyone you assigned. Dropping the people who did not notice the manipulation can bias the result, because noticing is not random.
+- **Robust standard errors:** standard errors that still hold when the spread of the outcome differs between groups.

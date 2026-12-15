@@ -17,6 +17,8 @@ By the end of the week, students can:
 5. Use a permutation or bootstrap check on a result that has no simple formula.
 6. Run one track's method on planted data, check it against the known answer, and plan how to run it on their own data.
 
+**New words this week** are explained in the [Glossary](../project/glossary.md#week-7-applying-statistics-to-social-media-data).
+
 ## Session 1: the shared core (everyone)
 
 ### Required reading
